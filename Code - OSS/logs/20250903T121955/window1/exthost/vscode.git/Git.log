@@ -1,0 +1,30 @@
+2025-09-03 12:19:57.463 [info] [main] Log level: Info
+2025-09-03 12:19:57.463 [info] [main] Validating found git in: "git"
+2025-09-03 12:19:57.463 [info] [main] Using git "2.51.0" from "git"
+2025-09-03 12:19:57.463 [info] [Model][doInitialScan] Initial repository scan started
+2025-09-03 12:19:57.463 [info] > git rev-parse --show-toplevel [9ms]
+2025-09-03 12:19:57.463 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [3ms]
+2025-09-03 12:19:57.463 [info] [Model][openRepository] Opened repository (path): /home/picadisimo/Documents/esc/Programacion/carrera_de_bugs
+2025-09-03 12:19:57.463 [info] [Model][openRepository] Opened repository (real path): /home/picadisimo/Documents/esc/Programacion/carrera_de_bugs
+2025-09-03 12:19:57.463 [info] [Model][openRepository] Opened repository (kind): repository
+2025-09-03 12:19:57.463 [info] > git rev-parse --show-toplevel [12ms]
+2025-09-03 12:19:57.463 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-09-03 12:19:57.463 [info] > git config --get commit.template [16ms]
+2025-09-03 12:19:57.487 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [25ms]
+2025-09-03 12:19:57.508 [info] > git status -z -uall [11ms]
+2025-09-03 12:19:57.508 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [6ms]
+2025-09-03 12:19:57.532 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [12ms]
+2025-09-03 12:19:57.556 [info] > git config --get --local branch.main.vscode-merge-base [15ms]
+2025-09-03 12:19:57.556 [warning] [Git][config] git config failed: Failed to execute git
+2025-09-03 12:19:57.566 [info] > git config --get commit.template [36ms]
+2025-09-03 12:19:57.581 [info] > git reflog main --grep-reflog=branch: Created from *. [14ms]
+2025-09-03 12:19:57.589 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [9ms]
+2025-09-03 12:19:57.617 [info] > git status -z -uall [15ms]
+2025-09-03 12:19:57.617 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-09-03 12:19:57.622 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [34ms]
+2025-09-03 12:19:57.622 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-09-03 12:19:57.622 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2025-09-03 12:19:57.949 [info] > git show --textconv :index.js [4ms]
+2025-09-03 12:19:57.950 [info] > git ls-files --stage -- index.js [1ms]
+2025-09-03 12:19:57.955 [info] > git cat-file -s 7b571e8543291a945cb227e1c88a2d4886d02761 [0ms]
+2025-09-03 12:19:58.009 [info] > git check-ignore -v -z --stdin [1ms]

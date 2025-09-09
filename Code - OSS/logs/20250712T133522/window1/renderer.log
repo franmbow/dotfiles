@@ -1,0 +1,6 @@
+2025-07-12 13:35:23.383 [info] Started local extension host with pid 47980.
+2025-07-12 13:35:23.402 [info] Started initializing default profile extensions in extensions installation folder. file:///home/picadisimo/.vscode-oss/extensions
+2025-07-12 13:35:23.472 [info] ComputeTargetPlatform: linux-x64
+2025-07-12 13:35:23.514 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/picadisimo/.vscode-oss/extensions
+2025-07-12 13:35:23.519 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-07-12 13:35:26.305 [info] [perf] Render performance baseline is 15ms

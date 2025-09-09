@@ -1,0 +1,4 @@
+2025-09-03 12:19:56.470 [info] Started local extension host with pid 10376.
+2025-09-03 12:19:59.623 [info] [perf] Render performance baseline is 13ms
+2025-09-03 12:20:26.533 [warning] Settings pattern "mcp" doesn't match any settings
+2025-09-03 12:20:26.533 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList

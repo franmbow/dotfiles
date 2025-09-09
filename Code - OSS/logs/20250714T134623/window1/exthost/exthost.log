@@ -1,0 +1,13 @@
+2025-07-14 13:46:23.911 [info] Extension host with pid 34353 started
+2025-07-14 13:46:23.943 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-07-14 13:46:23.950 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-07-14 13:46:23.984 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-07-14 13:46:24.015 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-07-14 13:46:24.154 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-07-14 13:46:24.159 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-07-14 13:46:24.184 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-07-14 13:46:24.235 [info] Eager extensions activated
+2025-07-14 13:46:24.236 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-07-14 13:46:24.237 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-07-14 13:46:33.640 [info] Extension host terminating: renderer closed the MessagePort
+2025-07-14 13:46:33.647 [info] Extension host with pid 34353 exiting with code 0
